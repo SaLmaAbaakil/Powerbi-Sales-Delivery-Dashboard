@@ -24,7 +24,6 @@ This repository brings together the Power BI dashboard and its accompanying tech
 │   └── Sales_Delivery_BI.pbix
 ├── report/
 │   └── Dashboard_report.pdf
-└── latex/            # Optional: LaTeX source files and visual assets
 ```
 
 ## Notes & Limitations
