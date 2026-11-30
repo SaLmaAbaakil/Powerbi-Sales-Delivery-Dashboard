@@ -34,5 +34,5 @@ This repository brings together the Power BI dashboard and its accompanying tech
 ## Author & Context
 
 - **Author**: Selma Abaakil
-- **Program**: Master in Data Engineering and Artificial Intelligence (IDIA), ENSA Taroudant — Ibn Zohr University (2026/2027)
+- **Program**: Master in Data Engineering and Artificial Intelligence (IDIA), ENSIASD Taroudant — Ibn Zohr University (2026/2027)
 - **Supervisor**: Prof. Anas El Attaoui
